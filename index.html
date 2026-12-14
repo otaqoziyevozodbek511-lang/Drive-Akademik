@@ -1,0 +1,384 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DRIVE ACADEMY | Avtomaktab</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="#" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-car"></i></span>
+                DRIVE<span>ACADEMY</span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="#home" data-i18n="navHome">Bosh sahifa</a>
+                <a href="#about" data-i18n="navAbout">Biz haqimizda</a>
+                <a href="#courses" data-i18n="navCourses">Kurslar</a>
+                <a href="#teachers" data-i18n="navTeachers">Instruktorlar</a>
+                <a href="#contact" data-i18n="navContact">Aloqa</a>
+            </nav>
+
+            <div class="nav-right">
+                <select id="language">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+
+                <a href="#register" class="nav-btn" data-i18n="navButton">
+                    Ro‘yxatdan o‘tish
+                </a>
+
+                <button class="menu-toggle" aria-label="Menyuni ochish">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-overlay"></div>
+
+        <div class="container hero-content">
+
+            <div class="hero-text">
+
+                <div class="hero-label">
+                    <span></span>
+                    <p data-i18n="heroLabel">ISHONCHLI TA'LIM • XAVFSIZ HAYDOV</p>
+                </div>
+
+                <h1 data-i18n="heroTitle">
+                    Yo‘llarda ishonch bilan <span>harakatlaning.</span>
+                </h1>
+
+                <p class="hero-description" data-i18n="heroDescription">
+                    Professional instruktorlar bilan haydovchilikni
+                    o‘rganing. Biz bilan yo‘llarda mustaqil va
+                    ishonchli harakatlanishni boshlang.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#register" class="btn-primary">
+                        <span data-i18n="heroButton">Kursga yozilish</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#courses" class="btn-secondary">
+                        <i class="fa-solid fa-circle-play"></i>
+                        <span data-i18n="heroMore">Kurslarni ko‘rish</span>
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>5+</h3>
+                        <p data-i18n="stat1">Yillik tajriba</p>
+                    </div>
+
+                    <div>
+                        <h3>1000+</h3>
+                        <p data-i18n="stat2">O‘quvchilar</p>
+                    </div>
+
+                    <div>
+                        <h3>10+</h3>
+                        <p data-i18n="stat3">Professional instruktor</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="hero-badge">
+                <i class="fa-solid fa-shield-halved"></i>
+                <div>
+                    <strong data-i18n="badgeTitle">Xavfsiz haydov</strong>
+                    <p data-i18n="badgeText">Bizning ustuvor maqsadimiz</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ADVANTAGES -->
+    <section class="advantages" id="about">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label" data-i18n="aboutLabel">BIZNING AFZALLIKLARIMIZ</span>
+                <h2 data-i18n="aboutTitle">Nega aynan DRIVE ACADEMY?</h2>
+                <p data-i18n="aboutDescription">
+                    Sifatli ta'lim va professional yondashuv orqali
+                    haydovchilikni osonroq o‘rganing.
+                </p>
+            </div>
+
+            <div class="advantage-grid">
+
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h3 data-i18n="adv1Title">Tajribali instruktorlar</h3>
+                    <p data-i18n="adv1Text">
+                        Malakali mutaxassislar bilan individual mashg‘ulotlar.
+                    </p>
+                </div>
+
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-car-side"></i>
+                    </div>
+                    <h3 data-i18n="adv2Title">Zamonaviy avtomobillar</h3>
+                    <p data-i18n="adv2Text">
+                        Amaliy mashg‘ulotlar uchun qulay avtomobillar.
+                    </p>
+                </div>
+
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-book-open"></i>
+                    </div>
+                    <h3 data-i18n="adv3Title">Nazariy bilimlar</h3>
+                    <p data-i18n="adv3Text">
+                        Yo‘l harakati qoidalarini puxta o‘rganish.
+                    </p>
+                </div>
+
+                <div class="advantage-card">
+                    <div class="advantage-icon">
+                        <i class="fa-solid fa-clock"></i>
+                    </div>
+                    <h3 data-i18n="adv4Title">Qulay jadval</h3>
+                    <p data-i18n="adv4Text">
+                        Mashg‘ulot vaqtlarini kelishib olish imkoniyati.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- COURSES -->
+    <section class="courses" id="courses">
+
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label" data-i18n="courseLabel">TA'LIM YO‘NALISHLARI</span>
+                <h2 data-i18n="courseTitle">Haydovchilik kurslari</h2>
+                <p data-i18n="courseDescription">
+                    O‘zingizga mos haydovchilik toifasini tanlang.
+                </p>
+            </div>
+
+            <div class="course-grid">
+
+                <div class="course-card">
+                    <div class="course-icon"><i class="fa-solid fa-car"></i></div>
+                    <span class="course-tag">B</span>
+                    <h3 data-i18n="courseB">Yengil avtomobillar</h3>
+                    <p data-i18n="courseBText">
+                        Yengil avtomobillarni boshqarish bo‘yicha nazariy
+                        va amaliy mashg‘ulotlar.
+                    </p>
+                    <a href="#register" class="course-link">
+                        <span data-i18n="courseMore">Batafsil</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon"><i class="fa-solid fa-truck"></i></div>
+                    <span class="course-tag">C</span>
+                    <h3 data-i18n="courseC">Yuk avtomobillari</h3>
+                    <p data-i18n="courseCText">
+                        Yuk avtomobillarini boshqarish bo‘yicha
+                        nazariy va amaliy ta'lim.
+                    </p>
+                    <a href="#register" class="course-link">
+                        <span data-i18n="courseMore">Batafsil</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon"><i class="fa-solid fa-bus"></i></div>
+                    <span class="course-tag">D</span>
+                    <h3 data-i18n="courseD">Yo‘lovchi transporti</h3>
+                    <p data-i18n="courseDText">
+                        Yo‘lovchi tashish transport vositalarini
+                        boshqarish bo‘yicha ta'lim.
+                    </p>
+                    <a href="#register" class="course-link">
+                        <span data-i18n="courseMore">Batafsil</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon"><i class="fa-solid fa-motorcycle"></i></div>
+                    <span class="course-tag">A</span>
+                    <h3 data-i18n="courseA">Mototsikllar</h3>
+                    <p data-i18n="courseAText">
+                        Mototsikl boshqarish asoslari va xavfsizlik qoidalari.
+                    </p>
+                    <a href="#register" class="course-link">
+                        <span data-i18n="courseMore">Batafsil</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- TEACHERS -->
+    <section class="teachers" id="teachers">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label" data-i18n="teacherLabel">BIZNING JAMOA</span>
+                <h2 data-i18n="teacherTitle">Professional instruktorlar</h2>
+                <p data-i18n="teacherDescription">
+                    Sizning ta'limingiz uchun mas'uliyatli mutaxassislar.
+                </p>
+            </div>
+
+            <div class="teacher-placeholder">
+                <i class="fa-solid fa-users"></i>
+                <h3 data-i18n="teacherSoon">Instruktorlar bilan tanishing</h3>
+                <p data-i18n="teacherSoonText">
+                    Instruktorlarimiz haqidagi ma'lumotlar tez orada joylanadi.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- REGISTER -->
+    <section class="register" id="register">
+
+        <div class="container register-container">
+
+            <div class="register-info">
+                <span class="section-label" data-i18n="registerLabel">BIZ BILAN BOG‘LANING</span>
+                <h2 data-i18n="registerTitle">
+                    Haydovchilik sari birinchi qadamingizni qo‘ying!
+                </h2>
+                <p data-i18n="registerDescription">
+                    Ariza qoldiring. Biz siz bilan bog‘lanib,
+                    kurslar haqida batafsil ma'lumot beramiz.
+                </p>
+
+                <div class="register-contact">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>+998 90 123 45 67</span>
+                </div>
+            </div>
+
+            <form class="register-form" id="registerForm">
+
+                <h3 data-i18n="formTitle">Kursga yozilish</h3>
+
+                <input type="text" id="fullName"
+                    data-i18n-placeholder="formName"
+                    placeholder="Ism va familiyangiz" required>
+
+                <input type="tel" id="phone"
+                    placeholder="+998 XX XXX XX XX" required>
+
+                <select id="category" required>
+                    <option value="" data-i18n="formCategory">Toifani tanlang</option>
+                    <option value="A">A</option>
+                    <option value="B">B</option>
+                    <option value="C">C</option>
+                    <option value="D">D</option>
+                </select>
+
+                <button type="submit" class="btn-primary form-btn">
+                    <span data-i18n="formButton">Ariza yuborish</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+
+                <p class="form-message" id="formMessage"></p>
+
+            </form>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer" id="contact">
+
+        <div class="container footer-content">
+
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-icon"><i class="fa-solid fa-car"></i></span>
+                    DRIVE<span>ACADEMY</span>
+                </a>
+                <p data-i18n="footerText">
+                    Ishonchli haydovchilarni tayyorlash — bizning maqsadimiz.
+                </p>
+            </div>
+
+            <div class="footer-contact">
+                <h3 data-i18n="footerContact">Aloqa</h3>
+                <p><i class="fa-solid fa-phone"></i> +998 90 123 45 67</p>
+                <p><i class="fa-solid fa-location-dot"></i> <span data-i18n="footerAddress">O‘zbekiston</span></p>
+                <p><i class="fa-solid fa-envelope"></i> info@driveacademy.uz</p>
+            </div>
+
+            <div class="footer-social">
+                <h3 data-i18n="footerSocial">Ijtimoiy tarmoqlar</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-telegram"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            © 2026 DRIVE ACADEMY. <span data-i18n="copyright">Barcha huquqlar himoyalangan.</span>
+        </div>
+
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
